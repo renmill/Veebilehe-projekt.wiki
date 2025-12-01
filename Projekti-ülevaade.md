@@ -18,7 +18,7 @@ See wiki kirjeldab meie rühmatööd **Koodiracer**, mis on TypeRacerist inspire
 
 - **HTML**: `index.html`, `info.html`, `äpp.html`, `statistika.html` jne.
 - **CSS**: üldine kujundus `stiil.css` ning mängu enda stiil `äpp.css`.
-- **JavaScript**: mänguloogika failis `äpp.js` (taimer, WPM arvutus, veasüsteem, caret, rea numbrid jne).
+- **JavaScript**: mänguloogika failis `äpp.js` (taimer, WPM arvutus, veasüsteem, rea numbrid jne).
 
 ## Projekti eesmärk
 
