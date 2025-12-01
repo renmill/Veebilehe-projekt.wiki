@@ -3,8 +3,8 @@
 See wiki kirjeldab meie rühmatööd **Koodiracer**, mis on TypeRacerist inspireeritud ajapeale kodeerimise mäng. Mängija trükib ette antud Python- või JavaScripti koodijuppe ning süsteem mõõdab sisestuskiirust (WPM), täpsust ja vigade arvu.
 
 ## Tiim
-- Robert Koor – roll: frontend / HTML & CSS
-- Rene Miller – roll: JavaScript / mänguloogika
+- Robert Koor – roll: frontend / HTML & CSS / mänguloogika
+- Rene Miller – roll: JavaScript / mänguloogika / frontend
 - Nikita Kohtov – roll: testimine / dokumentatsioon
 
 ## Mängu kirjeldus
