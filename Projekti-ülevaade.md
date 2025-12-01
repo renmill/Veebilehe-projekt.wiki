@@ -9,7 +9,7 @@ See wiki kirjeldab meie rühmatööd **Koodiracer**, mis on TypeRacerist inspire
 
 ## Mängu kirjeldus
 
-- Mäng algab nupust **“Alusta mängu”**, pärast mida kuvatakse koodijupp.
+- Mäng algab nupust **“Alusta trükkimist”**, pärast mida kuvatakse koodijupp.
 - Mängija sisestab koodi peidetud tekstikasti, samal ajal kuvatakse rea-numbritega koodiblokk.
 - Vale sisestus märgitakse punaseks ning vead arvestatakse statistikas, ka siis, kui mängija need hiljem parandab.
 - Lõpus kuvatakse eraldi tulemuse kaart lõpliku WPM, täpsuse, aja ja vigade arvuga.
